@@ -1,0 +1,21 @@
+date,league,home_team,away_team,home_goals,away_goals
+2024-01-01,DEMO,North FC,South FC,2,0
+2024-01-08,DEMO,South FC,East FC,1,1
+2024-01-15,DEMO,West FC,North FC,0,1
+2024-01-22,DEMO,East FC,West FC,2,2
+2024-01-29,DEMO,North FC,East FC,1,0
+2024-02-05,DEMO,South FC,West FC,0,2
+2024-02-12,DEMO,East FC,South FC,3,1
+2024-02-19,DEMO,West FC,North FC,1,1
+2024-02-26,DEMO,North FC,South FC,2,1
+2024-03-04,DEMO,South FC,East FC,0,0
+2024-03-11,DEMO,West FC,North FC,2,1
+2024-03-18,DEMO,East FC,West FC,1,0
+2024-03-25,DEMO,North FC,East FC,3,1
+2024-04-01,DEMO,South FC,West FC,1,2
+2024-04-08,DEMO,East FC,South FC,1,1
+2024-04-15,DEMO,West FC,North FC,0,2
+2024-04-22,DEMO,North FC,South FC,1,1
+2024-04-29,DEMO,South FC,East FC,2,0
+2024-05-06,DEMO,West FC,North FC,1,0
+2024-05-13,DEMO,East FC,West FC,2,1
